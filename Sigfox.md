@@ -16,8 +16,8 @@ The table below shows all value selected for these différents parameter and how
 | Parameter | Value(s) 100bps | Details 100bps | Value(s) 600bps | Details 600bps |
 |:---:|:---:|---|---|---|
 | Amplitude LUT | List of output power | Empirically determined value. |  |  |
-| Frequency step  | 10Khz | 10Khz is the minium of chipset datasheet<br>To accumulate a phase change of π : $T = 1/(2*Frequency Step)$&  |  |  |
-| LUT element playing period | 50µs | $T = 1/(2*Frequency Step)$<br>$=1/2*10khz=50µs$ |  |  |
+| Frequency step  | 10Khz | 10Khz is the minium of chipset datasheet<br>To accumulate a phase change of π : $T = 1/(2*Frequency Step)$  |  |  |
+| LUT element playing period | 50µs | $T = 1/(2*Frequency Step)$<br>$=1/(2 * 10)=50µs$ |  |  |
 | LUT element  | 200 | $LUT element=Symbole Time/LUT element Playing Period$<br>$=10ms/50µs=200$ |  |  |
 
 # 2.2. Library
