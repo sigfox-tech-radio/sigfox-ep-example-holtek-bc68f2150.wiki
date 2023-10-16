@@ -33,3 +33,9 @@ The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/si
 | REF23 | RSA Test report RC1 100bps high power | NA  |
 | REF24 | RSA Test report RC1 600bps | NA  |
 | REF25 | RSA test report RC2 | NA |
+
+## 1.3. Hardware Synoptic
+
+<p align="center">
+<img src="https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/images/holtek_bc68f2150_architecture.drawio.png" width="800"/>
+</p>
