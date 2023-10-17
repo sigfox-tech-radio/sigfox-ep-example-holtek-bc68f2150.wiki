@@ -1,4 +1,4 @@
-# Holtek bc68f2150 Sigfox library implementation example
+# Holtek BC68F2150 Sigfox library implementation example
 
 <p align="center">
 <img src="images/holtek-semiconductor.png" width="200" />
