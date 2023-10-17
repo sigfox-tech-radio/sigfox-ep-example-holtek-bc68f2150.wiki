@@ -10,3 +10,21 @@ For informations here you will found some conducted pre-tests made by Unabiz for
 > The partner implementing the Holtek BC68F2150 on his device design have to match with regulation requirements and shall make all the tests, qualification and reports requested by the local regulation.
 > 
 > This report presented here is partial and cannot be used to prove that the partners device is compliant. It's the responsability of the partner to achieve these measurements. 
+
+## 6.1.1 Below some figures in RC1 conducted mode
+
+ * Operating Channel - CW
+
+![Operating Channel - CW](images/RC1-Operating-Channel-CW.png)
+
+ * Operating frequency Band - Sweep
+ * Spurious Narrow - CW
+ * Spurious Full Band - CW
+ * Spurious XTAL - CW
+
+
+
+
+
+
+
