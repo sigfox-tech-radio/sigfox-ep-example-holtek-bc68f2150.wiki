@@ -21,7 +21,7 @@ Sigfox RF and PROTOCOL Test Report
 | :---: | :---: | :---: |
 |Author|Unabiz|2023-10-03|
 |Review|Unabiz||
-|Maximum Voltage|Modulated Output Power measured: 10.0dBm<br />Link Budget: ❌NOT_BALANCED||
+|Maximum Voltage|Modulated Output Power measured: 10.0dBm<br />Link Budget: ✅NOT_APPLICABLE||
 
 # 1 Introduction
 
