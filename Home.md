@@ -13,7 +13,7 @@ The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/si
 
 | Application 	| Features 	| Ressource Folder 	|
 |:---:	|:---:	|---	|
-| <ul><li>Low-Cost UNABIZ transmitter</li><li>IOT</li><li>Asset tracking</li><li>Smart Home</li></ul> 	|  <ul><li>2.3V to 3.3V application</li><li>Sigfox RC1 power class 2 device</li><li>Sigfox N=3</li><li>Sigfox Authentication</li></ul> 	| <ul><li>Schematics</li><li>Layout</li><li>Bill of Materials</li><li> Firmware SW Files </li></ul> 	|
+| <ul><li>Low-Cost Sigfox device</li><li>IOT</li><li>Asset tracking</li><li>Smart Home</li></ul> 	|  <ul><li>2.3V to 3.3V application</li><li>Sigfox RC1 power class 2 device</li><li>Sigfox N=3</li><li>Sigfox Authentication</li></ul> 	| <ul><li>Schematics</li><li>Layout</li><li>Bill of Materials</li><li> Firmware SW Files </li></ul> 	|
 
 ## 1.2. Document References
 
