@@ -18,9 +18,23 @@ For informations here you will found some conducted pre-tests made by Unabiz for
 ![Operating Channel - CW](images/RC1-Operating-Channel-CW.png)
 
  * Operating frequency Band - Sweep
+
+![Operating frequency Band - Sweep](images/RC1-Operating-frequency-Band-Sweep.png)
+
  * Spurious Narrow - CW
+
+![Spurious Narrow - CW](images/RC1-Spurious-Narrow-CW.png)
+
  * Spurious Full Band - CW
+
+![Spurious Full Band - CW](images/RC1-Spurious-Full-Band-CW.png)
+
  * Spurious XTAL - CW
+
+![Spurious XTAL - CW](images/RC1-Spurious-XTAL-CW.png)
+
+## 6.1.2 Below some figures in RC3 conducted mode
+
 
 
 
