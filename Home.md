@@ -13,7 +13,7 @@ The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/si
 
 | Application 	| Features 	| Ressource Folder 	|
 |:---:	|:---:	|---	|
-| <ul><li>Low-Cost Sigfox device</li><li>IOT</li><li>Asset tracking</li><li>Smart Home</li></ul> 	|  <ul><li>2.3V to 3.3V application</li><li>Sigfox RC1 power class 2 device</li><li>Sigfox N=3</li><li>Sigfox Authentication</li></ul> 	| <ul><li>Schematics</li><li>Layout</li><li>Bill of Materials</li><li> Firmware SW Files </li></ul> 	|
+| <ul><li>Low-Cost Sigfox device</li><li>IOT</li><li>Asset tracking</li><li>Smart Home</li></ul> 	|  <ul><li>2.3V to 3.3V application</li><li>Sigfox RC1 power class 2 device</li><li>Sigfox N=1 to N=3</li><li>Sigfox Authentication</li></ul> 	| <ul><li>Schematics</li><li>Layout</li><li>Bill of Materials</li><li> Firmware SW Files </li></ul> 	|
 
 ## 1.2. Document References
 
@@ -27,7 +27,7 @@ The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/si
 | REF6 | Github page with FW example (please ask your Unabiz contact to grant the access) | [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150) |
 | REF7 | GitHub repository of the Open source Sigfox Library | [sigfox-ep-lib](https://github.com/sigfox-tech-radio/sigfox-ep-lib) |
 | REF8 | RSA  | https://build.sigfox.com/sdr-dongle#sigfox-radio-signal-analyzer-rsa |
-| REF9 | Hardware files (PCB, schemat, BOM, gerber, Altium project)  | [LCD-HOLTEK-V4.0.0.zip](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/zips/LCD-HOLTEK-RUN4-V4.0.0.zip) |
+| REF9 | Hardware files (PCB, schematics, BOM, gerber, Altium project)  | [LCD-HOLTEK-V4.0.0.zip](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/zips/LCD-HOLTEK-RUN4-V4.0.0.zip) |
 | REF20 | Emitech Radio test report ETSI | [RR-EVE-23E250-1A Ed.0.pdf](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/pdf/RR-EVE-23E250-1A%20Ed.0.pdf) |
 | REF21 | Emitech Radio test report FCC | [RR-EVE-23E250-2A Ed.0.pdf](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/pdf/RR-EVE-23E250-2A%20Ed.0.pdf) |
 | REF22 | RSA RF & Protocol RC1 100bps low power | [RFP RC1 100bps low power](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/rc1_100bps)  |
