@@ -94,28 +94,28 @@ The qualification is performed using following Laboratory instrumentation :
 
 ## 2.4 Laboratory Instrumentation
 
-|No.|Equipment|Manufacturer|Serial Number|Last Calibration|Next Calibration|
-| :---: | :---: | :---: | :---: | :---: | :---: |
-|A| FSV7| Rohde\&Schwarz| 1321.3008k07-103020| 2021-10|  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
-|| | | | |  |
+|No.|Equipment|Manufacturer|Serial Number|
+| :---: | :---: | :---: | :---: |
+|A| FSV7| Rohde\&Schwarz|  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
+|| | |  |
 
 ## 2.5 Firmware
 
