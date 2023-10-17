@@ -15,28 +15,47 @@ For informations here you will found some conducted pre-tests made by Unabiz for
 
  * Operating Channel - CW
 
-![Operating Channel - CW](images/RC1-Operating-Channel-CW.png)
+![RC1 Operating Channel - CW](images/RC1-Operating-Channel-CW.png)
 
  * Operating frequency Band - Sweep
 
-![Operating frequency Band - Sweep](images/RC1-Operating-frequency-Band-Sweep.png)
+![RC1 Operating frequency Band - Sweep](images/RC1-Operating-frequency-Band-Sweep.png)
 
  * Spurious Narrow - CW
 
-![Spurious Narrow - CW](images/RC1-Spurious-Narrow-CW.png)
+![RC1 Spurious Narrow - CW](images/RC1-Spurious-Narrow-CW.png)
 
  * Spurious Full Band - CW
 
-![Spurious Full Band - CW](images/RC1-Spurious-Full-Band-CW.png)
+![RC1 Spurious Full Band - CW](images/RC1-Spurious-Full-Band-CW.png)
 
  * Spurious XTAL - CW
 
-![Spurious XTAL - CW](images/RC1-Spurious-XTAL-CW.png)
+![RC1 Spurious XTAL - CW](images/RC1-Spurious-XTAL-CW.png)
 
 ## 6.1.2 Below some figures in RC3 conducted mode
 
+ * Output power
 
+![RC3 Output power](images/RC3-Output-power.png)
 
+ * Spurious narrow
+
+![RC3 Spurious narrow](images/RC3-Spurious-narrow.png)
+
+ * Spurious wide band
+
+![RC3 Spurious wide band](images/RC3-Spurious-wide-band.png)
+
+## 6.1.3 Below some figures in RC4 conducted mode
+
+* Spurious Narrow band
+
+![RC4 Spurious Narrow band](images/RC4-Spurious-Narrow-band.png)
+
+* Spurious wide band
+
+![RC4 Spurious wide band](images/RC4-Spurious-wide-band.png)
 
 
 
