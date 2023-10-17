@@ -9,7 +9,7 @@
 
 ## 1.1. Description
 
-The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150) is a implementation example of [Sigfox EP library](https://github.com/sigfox-tech-radio/sigfox-ep-lib) for [BC68F2150](https://www.holtek.com/page/vg/BC68F2150new). This example implementation was designed for specific hardware for which all the information (schema, gerber, bom, design...) is provided and detailed here.
+The [sigfox-ep-example-holtek-bc68f2150](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150) is a implementation example of [Sigfox EP library](https://github.com/sigfox-tech-radio/sigfox-ep-lib) for [BC68F2150](https://www.holtek.com/page/vg/BC68F2150). This example implementation was designed for specific hardware for which all the information (schema, gerber, bom, design...) is provided and detailed here.
 
 | Application 	| Features 	| Ressource Folder 	|
 |:---:	|:---:	|---	|
