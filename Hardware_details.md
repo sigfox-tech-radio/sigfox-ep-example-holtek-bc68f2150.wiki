@@ -38,7 +38,7 @@ The following components need to be equipped : L2, L3, L4, L5, C10, C11, C12 and
 
 ### 4.2.2.2. RC3 and RC4 Matching filter configuration
 
-The following components need to be equipped : R2 and R6 = 0ohm, FL1 SAW filter ref : B39921B3419U41 and C10 = 1pF
+The following components need to be equipped : R2 and R6 = 0ohm, FL1 SAW filter ref : B39921B3419U41, C10 = 1pF and L2 = 0ohm
 
 > [!WARNING]  
 > L2, L3, L4, L5, C11, C12 and C13 are not equipped
