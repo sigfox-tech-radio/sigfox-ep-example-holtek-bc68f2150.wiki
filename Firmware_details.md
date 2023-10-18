@@ -8,7 +8,7 @@ In order to be reader-friendly, the firmware architecture is divided into three 
 [![firmware architecture](images/holtek_bc68f2150_firmware_architecture.drawio.png)](https://app.diagrams.net/?lightbox=1#Uhttps%3A%2F%2Fraw.githubusercontent.com%2Fwiki%2Fsigfox-tech-radio%2Fsigfox-ep-example-holtek-bc68f2150%2Fimages%2Fholtek_bc68f2150_firmware_architecture.drawio.png)
 
 <p align="center">
-<img src="images/holtek_bc68f2150_firmware_architecture.drawio.png)" width="600"/>
+<img src="images/holtek_bc68f2150_firmware_architecture.drawio.png" width="600"/>
 </p>
 
 To reduce the memory footprint and stack's depth some SoC registers can be configured directly in all layers.
