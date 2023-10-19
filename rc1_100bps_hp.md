@@ -13,15 +13,15 @@ Sigfox RF and PROTOCOL Test Report
  *Sigfox lib/Addon :* **v3.3**
 
 <p align="center">
-    <img src="images/rc1_100bps/BOARD.png" height="600"/>
+    <img src="images/rc1_100bps_hp/BOARD.png" height="600"/>
 </p>
 
 
 ||Name|Date|
 | :---: | :---: | :---: |
-|Author|Unabiz|2023-10-03|
+|Author|Unabiz|2023-10-19|
 |Review|Unabiz||
-|Maximum Voltage|Modulated Output Power measured: 10.0dBm<br />Link Budget: ✅NOT_APPLICABLE||
+|Maximum Voltage|Modulated Output Power measured: 13.8dBm<br />Link Budget: ✅NOT_APPLICABLE||
 
 # 1 Introduction
 
@@ -173,15 +173,15 @@ All tests are sanctioned by following information:
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|10497|10.09|21.674|22.794|1.120|FEDCBA98|448|No|-|OK|OK|
-|PSK|Data|1|No|10615|10.13|31.857|32.977|1.120|FEDCBA98|449|No|-|OK|OK|
-|PSK|Data|1|No|10678|10.09|42.002|43.122|1.120|FEDCBA98|450|No|-|OK|OK|
-|PSK|Data|1|No|10802|10.20|52.185|53.305|1.120|FEDCBA98|451|No|-|OK|OK|
-|PSK|Data|1|No|10925|10.13|62.377|63.497|1.120|FEDCBA98|452|No|-|OK|OK|
-|PSK|Data|1|No|10987|10.13|72.560|73.680|1.120|FEDCBA98|453|No|-|OK|OK|
-|PSK|Data|1|No|11109|10.16|82.734|83.854|1.120|FEDCBA98|454|No|-|OK|OK|
-|PSK|Data|1|No|11168|10.24|92.917|94.037|1.120|FEDCBA98|455|No|-|OK|OK|
-|PSK|Data|1|No|11290|10.16|103.116|104.236|1.120|FEDCBA98|456|No|-|OK|OK|
+|PSK|Data|1|No|10679|13.60|28.239|29.359|1.120|FEDCBA98|310|No|-|OK|OK|
+|PSK|Data|1|No|10800|13.48|38.422|39.542|1.120|FEDCBA98|311|No|-|OK|OK|
+|PSK|Data|1|No|10859|13.52|48.545|49.665|1.120|FEDCBA98|312|No|-|OK|OK|
+|PSK|Data|1|No|10979|13.52|58.728|59.848|1.120|FEDCBA98|313|No|-|OK|OK|
+|PSK|Data|1|No|11103|13.48|68.925|70.045|1.120|FEDCBA98|314|No|-|OK|OK|
+|PSK|Data|1|No|11165|13.52|79.108|80.228|1.120|FEDCBA98|315|No|-|OK|OK|
+|PSK|Data|1|No|11287|13.48|89.281|90.401|1.120|FEDCBA98|316|No|-|OK|OK|
+|PSK|Data|1|No|11350|13.52|99.464|100.584|1.120|FEDCBA98|317|No|-|OK|OK|
+|PSK|Data|1|No|11470|13.60|109.646|110.766|1.120|FEDCBA98|318|No|-|OK|OK|
   
 Number of received frames : 9  
 Maximum step frequency error : 124 Hz
@@ -191,11 +191,11 @@ Maximum step frequency error : 124 Hz
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/FREQUENCY_HOPPING.png" />
+    <img src="images/rc1_100bps_hp/FREQUENCY_HOPPING.png" />
 </p>
   
 Number of received frames : 300  
-Frequency range : 153197 Hz
+Frequency range : 153582 Hz
 
 ***[PRS-RFP-003]* : Operational Frequencies Distribution :**
 
@@ -205,18 +205,18 @@ Number of received frames : 300
 ***[PRS-RFP-004]* : Static Frequency Tolerance :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS  
-Max Measured Static frequency Drift (in ppm) : 0.499925 ppm  
-Max Measured Static frequency Drift (in ppm) with aging and temperature : 10.4999 ppm  
+Max Measured Static frequency Drift (in ppm) : 0.737217 ppm  
+Max Measured Static frequency Drift (in ppm) with aging and temperature : 10.7372 ppm  
 Declared Aging for 5 years : 3.00 ppm - Declared Temperature Accuracy: 7.00 ppm - Product's Population Frequency Accuracy Declared: 10.00 ppm - 
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS  
-Max Measured Static frequency Drift (in ppm) : 0.778685 ppm  
-Max Measured Static frequency Drift (in ppm) with aging and temperature : 10.7787 ppm  
+Max Measured Static frequency Drift (in ppm) : 1.04477 ppm  
+Max Measured Static frequency Drift (in ppm) with aging and temperature : 11.0448 ppm  
 Declared Aging for 5 years : 3.00 ppm - Declared Temperature Accuracy: 7.00 ppm - Product's Population Frequency Accuracy Declared: 10.00 ppm - 
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS  
-Max Measured Static frequency Drift (in ppm) : 0.592077 ppm  
-Max Measured Static frequency Drift (in ppm) with aging and temperature : 10.5921 ppm  
+Max Measured Static frequency Drift (in ppm) : 0.744128 ppm  
+Max Measured Static frequency Drift (in ppm) with aging and temperature : 10.7441 ppm  
 Declared Aging for 5 years : 3.00 ppm - Declared Temperature Accuracy: 7.00 ppm - Product's Population Frequency Accuracy Declared: 10.00 ppm - 
 
 ***[PRS-RFP-010]* : DBPSK Modulation :**
@@ -224,25 +224,25 @@ Declared Aging for 5 years : 3.00 ppm - Declared Temperature Accuracy: 7.00 ppm 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|10434|10.00|12.159|14.239|2.080|FEDCBA98|424|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10418|9.99|14.394|16.474|2.080|FEDCBA98|425|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10412|10.00|16.629|18.709|2.080|FEDCBA98|426|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10640|13.82|18.197|20.277|2.080|FEDCBA98|4|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10625|13.76|20.431|22.511|2.080|FEDCBA98|5|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10621|13.78|22.666|24.746|2.080|FEDCBA98|6|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
 
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|10676|8.60|119.237|121.317|2.080|FEDCBA98|421|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10669|8.53|121.472|123.552|2.080|FEDCBA98|422|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10666|8.54|123.707|125.787|2.080|FEDCBA98|423|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10907|11.89|19.155|21.235|2.080|FEDCBA98|7|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10902|11.92|21.390|23.470|2.080|FEDCBA98|8|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10899|11.90|23.625|25.705|2.080|FEDCBA98|9|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
 
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|10514|10.51|7.320|9.400|2.080|FEDCBA98|427|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10493|10.41|9.555|11.635|2.080|FEDCBA98|428|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
-|PSK|Data|1|No|10487|10.45|11.790|13.870|2.080|FEDCBA98|429|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10646|14.21|285.785|287.865|2.080|FEDCBA98|1|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10628|14.25|288.019|290.099|2.080|FEDCBA98|2|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
+|PSK|Data|1|No|10624|14.26|290.254|292.334|2.080|FEDCBA98|3|No|AAAAAAAAAAAAAAAAAAAAAAAA|OK|OK|
 
 
 ***[PRS-RFP-011]* : Phase Measurement :**
@@ -250,88 +250,88 @@ Declared Aging for 5 years : 3.00 ppm - Declared Temperature Accuracy: 7.00 ppm 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/PHASE_NOM.png" />
+    <img src="images/rc1_100bps_hp/PHASE_NOM.png" />
 </p>
   
-RMS : 1.14166 $^{\circ}$  
-Peak : -5.47452 $^{\circ}$
+RMS : 1.41049 $^{\circ}$  
+Peak : -7.19319 $^{\circ}$
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/PHASE_MIN.png" />
+    <img src="images/rc1_100bps_hp/PHASE_MIN.png" />
 </p>
   
-RMS : 1.0842 $^{\circ}$  
-Peak : -9.19597 $^{\circ}$
+RMS : 1.40554 $^{\circ}$  
+Peak : 8.28741 $^{\circ}$
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/PHASE_MAX.png" />
+    <img src="images/rc1_100bps_hp/PHASE_MAX.png" />
 </p>
   
-RMS : 1.13369 $^{\circ}$  
-Peak : -4.26053 $^{\circ}$
+RMS : 1.40366 $^{\circ}$  
+Peak : -7.85636 $^{\circ}$
 
 ***[PRS-RFP-012]* : Extra Symbols Before The First Sigfox Bit Of The Frame :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_UP_NOM.png" />
+    <img src="images/rc1_100bps_hp/RAMP_UP_NOM.png" />
 </p>
   
-Measured extra symbol : 1.00729 symbols
+Measured extra symbol : 1.00677 symbols
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_UP_MIN.png" />
+    <img src="images/rc1_100bps_hp/RAMP_UP_MIN.png" />
 </p>
   
-Measured extra symbol : 1.00885 symbols
+Measured extra symbol : 1.00729 symbols
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_UP_MAX.png" />
+    <img src="images/rc1_100bps_hp/RAMP_UP_MAX.png" />
 </p>
   
-Measured extra symbol : 1.00833 symbols
+Measured extra symbol : 1.00677 symbols
 
 ***[PRS-RFP-013]* : Extra Symbols After The Last Sigfox Bit Of The Frame :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_DOWN_NOM.png" />
+    <img src="images/rc1_100bps_hp/RAMP_DOWN_NOM.png" />
 </p>
   
-Measured extra symbol : 0.876042 symbols
+Measured extra symbol : 0.877083 symbols
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_DOWN_MIN.png" />
+    <img src="images/rc1_100bps_hp/RAMP_DOWN_MIN.png" />
 </p>
   
-Measured extra symbol : 0.876042 symbols
+Measured extra symbol : 0.883333 symbols
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/RAMP_DOWN_MAX.png" />
+    <img src="images/rc1_100bps_hp/RAMP_DOWN_MAX.png" />
 </p>
   
-Measured extra symbol : 0.876042 symbols
+Measured extra symbol : 0.876563 symbols
 
 ***[PRS-RFP-014]* : TX Max Symbol Duration :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/BIT_RATE_NOM.png" />
+    <img src="images/rc1_100bps_hp/BIT_RATE_NOM.png" />
 </p>
   
 Maximum error : 0.0521105 \%
@@ -339,7 +339,7 @@ Maximum error : 0.0521105 \%
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/BIT_RATE_MIN.png" />
+    <img src="images/rc1_100bps_hp/BIT_RATE_MIN.png" />
 </p>
   
 Maximum error : 0.0521105 \%
@@ -347,7 +347,7 @@ Maximum error : 0.0521105 \%
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/BIT_RATE_MAX.png" />
+    <img src="images/rc1_100bps_hp/BIT_RATE_MAX.png" />
 </p>
   
 Maximum error : 0.0521105 \%
@@ -357,65 +357,65 @@ Maximum error : 0.0521105 \%
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/CUMULATED_ERROR_NOM.png" />
+    <img src="images/rc1_100bps_hp/CUMULATED_ERROR_NOM.png" />
 </p>
   
-Maximum error : -0.00155979 \%
+Maximum error : 0.000544116 \%
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/CUMULATED_ERROR_MIN.png" />
+    <img src="images/rc1_100bps_hp/CUMULATED_ERROR_MIN.png" />
 </p>
   
-Maximum error : 0.000398597 \%
+Maximum error : -0.000259473 \%
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/CUMULATED_ERROR_MAX.png" />
+    <img src="images/rc1_100bps_hp/CUMULATED_ERROR_MAX.png" />
 </p>
   
-Maximum error : -0.000885771 \%
+Maximum error : -0.00025531 \%
 
 ***[PRS-RFP-016]* : Power Spectral Density For Class 0 And 1 :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_NOM.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_NOM.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_dBc_NOM.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_dBc_NOM.png" />
 </p>
 
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_MIN.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_MIN.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_dBc_MIN.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_dBc_MIN.png" />
 </p>
 
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_MAX.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_MAX.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_dBc_MAX.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_dBc_MAX.png" />
 </p>
 
 
@@ -424,39 +424,39 @@ Maximum error : -0.000885771 \%
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_NOM.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_NOM.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_NOM.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_NOM.png" />
 </p>
 
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_MIN.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_MIN.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_MIN.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_MIN.png" />
 </p>
 
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/SPECTRUM_FULL_dBc_MAX.png" />
+    <img src="images/rc1_100bps_hp/SPECTRUM_FULL_dBc_MAX.png" />
 </p>
   
  
 
 <p align="center">
-    <img src="images/rc1_100bps/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_MAX.png" />
+    <img src="images/rc1_100bps_hp/POWER_SPECTRAL_DENSITY_Class_2_3_dBc_MAX.png" />
 </p>
 
 
@@ -465,82 +465,82 @@ Maximum error : -0.000885771 \%
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_NOM.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_NOM.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_NOM.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_NOM.png" />
 </p>
   
-Maximum measured drift : -6.85911 Hz/s
+Maximum measured drift : -7.97428 Hz/s
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_MIN.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_MIN.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MIN.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MIN.png" />
 </p>
   
-Maximum measured drift : -3.80455 Hz/s
+Maximum measured drift : -5.79157 Hz/s
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_MAX.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_MAX.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MAX.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MAX.png" />
 </p>
   
-Maximum measured drift : -11.4396 Hz/s
+Maximum measured drift : -9.05231 Hz/s
 
 ***[PRS-RFP-019]* : Established Frequency Dynamic Drift :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_NOM.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_NOM.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_NOM.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_NOM.png" />
 </p>
   
-Maximum measured drift : -11.1421 Hz/s
+Maximum measured drift : -10.8337 Hz/s
 
 <u>*Test Result Vmin Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_MIN.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_MIN.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MIN.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MIN.png" />
 </p>
   
-Maximum measured drift : -7.02172 Hz/s
+Maximum measured drift : -7.754 Hz/s
 
 <u>*Test Result Vmax Voltage*</u>:  ✔️PASS
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_MAX.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_MAX.png" />
 </p>
 
 
 <p align="center">
-    <img src="images/rc1_100bps/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MAX.png" />
+    <img src="images/rc1_100bps_hp/DYNAMIC_FREQUENCY_DRIFT_HZ_PER_S_MAX.png" />
 </p>
   
-Maximum measured drift : -14.8143 Hz/s
+Maximum measured drift : -14.6583 Hz/s
 
 ***[PRS-RFP-020]* : GFSK 600bps :**
 
@@ -567,15 +567,15 @@ Maximum measured drift : -14.8143 Hz/s
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|57578|10.15|64.162|65.282|1.120|FEDCBA98|445|No|-|OK|OK|
-|PSK|Data|2|No|61964|10.06|65.818|66.938|1.120|FEDCBA98|445|No|-|OK|OK|
-|PSK|Data|3|No|22836|10.06|67.475|68.595|1.120|FEDCBA98|445|No|-|OK|OK|
-|PSK|Data|1|No|-52047|10.25|88.083|89.203|1.120|FEDCBA98|446|No|-|OK|OK|
-|PSK|Data|2|No|16241|10.08|89.740|90.860|1.120|FEDCBA98|446|No|-|OK|OK|
-|PSK|Data|3|No|9949|10.10|91.397|92.517|1.120|FEDCBA98|446|No|-|OK|OK|
-|PSK|Data|1|No|-64749|10.20|112.807|113.927|1.120|FEDCBA98|447|No|-|OK|OK|
-|PSK|Data|2|No|15075|10.05|114.464|115.584|1.120|FEDCBA98|447|No|-|OK|OK|
-|PSK|Data|3|No|-61955|10.11|116.121|117.241|1.120|FEDCBA98|447|No|-|OK|OK|
+|PSK|Data|1|No|-4765|13.60|6.024|7.144|1.120|FEDCBA98|334|No|-|OK|OK|
+|PSK|Data|2|No|-45851|13.53|7.681|8.801|1.120|FEDCBA98|334|No|-|OK|OK|
+|PSK|Data|3|No|75484|13.41|9.337|10.457|1.120|FEDCBA98|334|No|-|OK|OK|
+|PSK|Data|1|No|64389|13.59|29.107|30.227|1.120|FEDCBA98|335|No|-|OK|OK|
+|PSK|Data|2|No|4197|13.52|30.764|31.884|1.120|FEDCBA98|335|No|-|OK|OK|
+|PSK|Data|3|No|40570|13.46|32.420|33.540|1.120|FEDCBA98|335|No|-|OK|OK|
+|PSK|Data|1|No|-60614|13.47|52.137|53.257|1.120|FEDCBA98|336|No|-|OK|OK|
+|PSK|Data|2|No|-51043|13.48|53.793|54.913|1.120|FEDCBA98|336|No|-|OK|OK|
+|PSK|Data|3|No|68158|13.33|55.450|56.570|1.120|FEDCBA98|336|No|-|OK|OK|
 
 
 ***[PRS-RFP-033]* : Public Key Switch :**
@@ -598,51 +598,51 @@ Maximum measured drift : -14.8143 Hz/s
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS
 |Modulation|Type|Frame|Rep bit|Freq|Rssi|Start|Stop|Length|Id|Msg C|Dlk|Data|hmac|crc|
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-|PSK|Data|1|No|-73977|10.05|10.099|11.219|1.120|FEDCBA98|430|No|-|OK|OK|
-|PSK|Data|2|No|72071|9.88|11.756|12.876|1.120|FEDCBA98|430|No|-|OK|OK|
-|PSK|Data|3|No|25437|9.96|13.413|14.533|1.120|FEDCBA98|430|No|-|OK|OK|
-|PSK|Bit|1|No|-43824|10.09|32.575|33.695|1.120|FEDCBA98|431|No|BitState=False|OK|OK|
-|PSK|Bit|2|No|58278|9.87|34.232|35.352|1.120|FEDCBA98|431|No|BitState=False|OK|OK|
-|PSK|Bit|3|No|-47072|9.93|35.889|37.009|1.120|FEDCBA98|431|No|BitState=False|OK|OK|
-|PSK|Bit|1|No|13732|10.05|55.091|56.211|1.120|FEDCBA98|432|No|BitState=True|OK|OK|
-|PSK|Bit|2|No|17690|9.97|56.748|57.868|1.120|FEDCBA98|432|No|BitState=True|OK|OK|
-|PSK|Bit|3|No|-51468|9.95|58.404|59.524|1.120|FEDCBA98|432|No|BitState=True|OK|OK|
-|PSK|Data|1|No|57557|9.95|77.601|78.801|1.200|FEDCBA98|433|No|40|OK|OK|
-|PSK|Data|2|No|64200|9.88|79.338|80.538|1.200|FEDCBA98|433|No|40|OK|OK|
-|PSK|Data|3|No|8595|9.89|81.075|82.275|1.200|FEDCBA98|433|No|40|OK|OK|
-|PSK|Data|1|No|12026|10.04|100.374|101.814|1.440|FEDCBA98|434|No|4041|OK|OK|
-|PSK|Data|2|No|67493|10.00|102.352|103.792|1.440|FEDCBA98|434|No|4041|OK|OK|
-|PSK|Data|3|No|51316|10.10|104.330|105.770|1.440|FEDCBA98|434|No|4041|OK|OK|
-|PSK|Data|1|No|-3481|9.98|123.850|125.290|1.440|FEDCBA98|435|No|404142|OK|OK|
-|PSK|Data|2|No|45886|9.96|125.828|127.268|1.440|FEDCBA98|435|No|404142|OK|OK|
-|PSK|Data|3|No|-26994|9.90|127.806|129.246|1.440|FEDCBA98|435|No|404142|OK|OK|
-|PSK|Data|1|No|4088|9.96|147.323|148.763|1.440|FEDCBA98|436|No|40414243|OK|OK|
-|PSK|Data|2|No|48878|10.01|149.302|150.742|1.440|FEDCBA98|436|No|40414243|OK|OK|
-|PSK|Data|3|No|1998|9.93|151.280|152.720|1.440|FEDCBA98|436|No|40414243|OK|OK|
-|PSK|Data|1|No|73423|9.98|170.823|172.583|1.760|FEDCBA98|437|No|4041424344|OK|OK|
-|PSK|Data|2|No|-48599|10.01|173.123|174.883|1.760|FEDCBA98|437|No|4041424344|OK|OK|
-|PSK|Data|3|No|-75397|10.01|175.423|177.183|1.760|FEDCBA98|437|No|4041424344|OK|OK|
-|PSK|Data|1|No|-13552|9.91|195.258|197.018|1.760|FEDCBA98|438|No|404142434445|OK|OK|
-|PSK|Data|2|No|50094|10.07|197.558|199.318|1.760|FEDCBA98|438|No|404142434445|OK|OK|
-|PSK|Data|3|No|76763|9.92|199.858|201.618|1.760|FEDCBA98|438|No|404142434445|OK|OK|
-|PSK|Data|1|No|-1|9.92|219.723|221.483|1.760|FEDCBA98|439|No|40414243444546|OK|OK|
-|PSK|Data|2|No|-49085|10.01|222.023|223.783|1.760|FEDCBA98|439|No|40414243444546|OK|OK|
-|PSK|Data|3|No|48017|10.00|224.323|226.083|1.760|FEDCBA98|439|No|40414243444546|OK|OK|
-|PSK|Data|1|No|-54381|9.85|244.172|245.932|1.760|FEDCBA98|440|No|4041424344454647|OK|OK|
-|PSK|Data|2|No|33743|10.06|246.472|248.232|1.760|FEDCBA98|440|No|4041424344454647|OK|OK|
-|PSK|Data|3|No|1757|9.97|248.772|250.532|1.760|FEDCBA98|440|No|4041424344454647|OK|OK|
-|PSK|Data|1|No|57316|9.91|268.617|270.697|2.080|FEDCBA98|441|No|404142434445464748|OK|OK|
-|PSK|Data|2|No|50468|9.98|271.239|273.319|2.080|FEDCBA98|441|No|404142434445464748|OK|OK|
-|PSK|Data|3|No|-61050|9.95|273.860|275.940|2.080|FEDCBA98|441|No|404142434445464748|OK|OK|
-|PSK|Data|1|No|-63902|9.86|294.041|296.121|2.080|FEDCBA98|442|No|40414243444546474849|OK|OK|
-|PSK|Data|2|No|68410|10.13|296.662|298.742|2.080|FEDCBA98|442|No|40414243444546474849|OK|OK|
-|PSK|Data|3|No|-43229|9.92|299.284|301.364|2.080|FEDCBA98|442|No|40414243444546474849|OK|OK|
-|PSK|Data|1|No|-62254|9.86|319.441|321.521|2.080|FEDCBA98|443|No|404142434445464748494A|OK|OK|
-|PSK|Data|2|No|14576|10.11|322.072|324.152|2.080|FEDCBA98|443|No|404142434445464748494A|OK|OK|
-|PSK|Data|3|No|71701|9.98|324.703|326.783|2.080|FEDCBA98|443|No|404142434445464748494A|OK|OK|
-|PSK|Data|1|No|2382|9.86|344.906|346.986|2.080|FEDCBA98|444|No|404142434445464748494A4B|OK|OK|
-|PSK|Data|2|No|-56896|10.10|347.537|349.617|2.080|FEDCBA98|444|No|404142434445464748494A4B|OK|OK|
-|PSK|Data|3|No|34652|9.94|350.168|352.248|2.080|FEDCBA98|444|No|404142434445464748494A4B|OK|OK|
+|PSK|Data|1|No|2684|13.67|8.334|9.454|1.120|FEDCBA98|319|No|-|OK|OK|
+|PSK|Data|2|No|-52010|13.47|9.991|11.111|1.120|FEDCBA98|319|No|-|OK|OK|
+|PSK|Data|3|No|6578|13.29|11.648|12.768|1.120|FEDCBA98|319|No|-|OK|OK|
+|PSK|Bit|1|No|31557|13.56|30.805|31.925|1.120|FEDCBA98|320|No|BitState=False|OK|OK|
+|PSK|Bit|2|No|10369|13.49|32.462|33.582|1.120|FEDCBA98|320|No|BitState=False|OK|OK|
+|PSK|Bit|3|No|-48471|13.41|34.119|35.239|1.120|FEDCBA98|320|No|BitState=False|OK|OK|
+|PSK|Bit|1|No|70680|13.56|53.330|54.450|1.120|FEDCBA98|321|No|BitState=True|OK|OK|
+|PSK|Bit|2|No|-76178|13.51|54.987|56.107|1.120|FEDCBA98|321|No|BitState=True|OK|OK|
+|PSK|Bit|3|No|-74289|13.50|56.644|57.764|1.120|FEDCBA98|321|No|BitState=True|OK|OK|
+|PSK|Data|1|No|39003|13.44|75.859|77.059|1.200|FEDCBA98|322|No|40|OK|OK|
+|PSK|Data|2|No|-1043|13.50|77.596|78.796|1.200|FEDCBA98|322|No|40|OK|OK|
+|PSK|Data|3|No|30265|13.42|79.334|80.534|1.200|FEDCBA98|322|No|40|OK|OK|
+|PSK|Data|1|No|-67807|13.46|98.607|100.047|1.440|FEDCBA98|323|No|4041|OK|OK|
+|PSK|Data|2|No|-31015|13.50|100.585|102.025|1.440|FEDCBA98|323|No|4041|OK|OK|
+|PSK|Data|3|No|52234|13.51|102.564|104.004|1.440|FEDCBA98|323|No|4041|OK|OK|
+|PSK|Data|1|No|32413|13.52|122.096|123.536|1.440|FEDCBA98|324|No|404142|OK|OK|
+|PSK|Data|2|No|58707|13.63|124.074|125.514|1.440|FEDCBA98|324|No|404142|OK|OK|
+|PSK|Data|3|No|-36511|13.54|126.053|127.493|1.440|FEDCBA98|324|No|404142|OK|OK|
+|PSK|Data|1|No|27592|13.40|145.584|147.024|1.440|FEDCBA98|325|No|40414243|OK|OK|
+|PSK|Data|2|No|74884|13.53|147.562|149.002|1.440|FEDCBA98|325|No|40414243|OK|OK|
+|PSK|Data|3|No|25258|13.43|149.541|150.981|1.440|FEDCBA98|325|No|40414243|OK|OK|
+|PSK|Data|1|No|-64327|13.33|169.059|170.819|1.760|FEDCBA98|326|No|4041424344|OK|OK|
+|PSK|Data|2|No|31302|13.66|171.359|173.119|1.760|FEDCBA98|326|No|4041424344|OK|OK|
+|PSK|Data|3|No|-6360|13.46|173.659|175.419|1.760|FEDCBA98|326|No|4041424344|OK|OK|
+|PSK|Data|1|No|15446|13.41|193.523|195.283|1.760|FEDCBA98|327|No|404142434445|OK|OK|
+|PSK|Data|2|No|-46824|13.64|195.823|197.583|1.760|FEDCBA98|327|No|404142434445|OK|OK|
+|PSK|Data|3|No|15124|13.44|198.123|199.883|1.760|FEDCBA98|327|No|404142434445|OK|OK|
+|PSK|Data|1|No|-66342|13.36|217.980|219.740|1.760|FEDCBA98|328|No|40414243444546|OK|OK|
+|PSK|Data|2|No|58097|13.61|220.281|222.041|1.760|FEDCBA98|328|No|40414243444546|OK|OK|
+|PSK|Data|3|No|-70997|13.54|222.581|224.341|1.760|FEDCBA98|328|No|40414243444546|OK|OK|
+|PSK|Data|1|No|-69212|13.36|242.414|244.174|1.760|FEDCBA98|329|No|4041424344454647|OK|OK|
+|PSK|Data|2|No|39480|13.63|244.714|246.474|1.760|FEDCBA98|329|No|4041424344454647|OK|OK|
+|PSK|Data|3|No|27758|13.56|247.015|248.775|1.760|FEDCBA98|329|No|4041424344454647|OK|OK|
+|PSK|Data|1|No|-69214|13.46|266.879|268.959|2.080|FEDCBA98|330|No|404142434445464748|OK|OK|
+|PSK|Data|2|No|38929|13.65|269.501|271.581|2.080|FEDCBA98|330|No|404142434445464748|OK|OK|
+|PSK|Data|3|No|-7342|13.53|272.122|274.202|2.080|FEDCBA98|330|No|404142434445464748|OK|OK|
+|PSK|Data|1|No|-46635|13.39|292.269|294.349|2.080|FEDCBA98|331|No|40414243444546474849|OK|OK|
+|PSK|Data|2|No|26046|13.62|294.891|296.971|2.080|FEDCBA98|331|No|40414243444546474849|OK|OK|
+|PSK|Data|3|No|-17719|13.53|297.512|299.592|2.080|FEDCBA98|331|No|40414243444546474849|OK|OK|
+|PSK|Data|1|No|-61951|13.33|317.704|319.784|2.080|FEDCBA98|332|No|404142434445464748494A|OK|OK|
+|PSK|Data|2|No|18297|13.70|320.335|322.415|2.080|FEDCBA98|332|No|404142434445464748494A|OK|OK|
+|PSK|Data|3|No|-26508|13.46|322.966|325.046|2.080|FEDCBA98|332|No|404142434445464748494A|OK|OK|
+|PSK|Data|1|No|21666|13.40|343.151|345.231|2.080|FEDCBA98|333|No|404142434445464748494A4B|OK|OK|
+|PSK|Data|2|No|20373|13.63|345.782|347.862|2.080|FEDCBA98|333|No|404142434445464748494A4B|OK|OK|
+|PSK|Data|3|No|-57268|13.56|348.413|350.493|2.080|FEDCBA98|333|No|404142434445464748494A4B|OK|OK|
   
 Number of expected frames : 45  
 Number of received frames : 45
@@ -680,8 +680,8 @@ Number of received frames : 45
 ***[PRS-RFP-050]* : TX Interframe Timing In Uplink Mode :**
 
 <u>*Test Result Vnom Voltage*</u>:  ✔️PASS  
-Minimum measured interframe : 0.536698 s  
-Maximum measured interframe : 0.551042 s
+Minimum measured interframe : 0.536734 s  
+Maximum measured interframe : 0.551094 s
 
 ***[PRS-RFP-051]* : TX Repeat Iimeout :**
 
@@ -731,16 +731,16 @@ Maximum measured interframe : 0.551042 s
 ***[PRS-RFP-070]* : Modulated Conducted Output Power :**
 
 <u>*Test Result Vnom Voltage*</u>:  🆗INFO  
-Minimum Measured output power : 9.98955 dBm  
-Maximum Measured output power : 10.0009 dBm
+Minimum Measured output power : 13.764 dBm  
+Maximum Measured output power : 13.8232 dBm
 
 <u>*Test Result Vmin Voltage*</u>:  🆗INFO  
-Minimum Measured output power : 8.52631 dBm  
-Maximum Measured output power : 8.59639 dBm
+Minimum Measured output power : 11.893 dBm  
+Maximum Measured output power : 11.923 dBm
 
 <u>*Test Result Vmax Voltage*</u>:  🆗INFO  
-Minimum Measured output power : 10.406 dBm  
-Maximum Measured output power : 10.5066 dBm
+Minimum Measured output power : 14.2107 dBm  
+Maximum Measured output power : 14.258 dBm
 
 ***[PRS-RFP-071]* : UUT Temperature Level :**
 
