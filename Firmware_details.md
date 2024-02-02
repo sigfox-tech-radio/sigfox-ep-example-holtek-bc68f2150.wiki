@@ -57,6 +57,17 @@ As the sigfox-ep-library is a git submodule, source file of the library are not 
 
 # 3.2. IDE 
 
+The IDE used for this project is [HT-IDE300](https://www.holtek.com/page/ice) . This IDE provided by Holtek includes all tools necessary for binary generating (Compiler, Linker, code editor, etc.). The user guide and programming guide is available in 'Help' menu of IDE. To Flash and debug it is necessary to use the (e-link)[https://www.holtek.com/page/detail/ice/e-link] probe tools provided by Holtek.
+
+> [!NOTE] 
+> Theses tools (IDE and Probe) can be installed on Ubuntu under [wine](https://www.winehq.org/) but somtimes the Probe may not be detected. A workaround can be apply to solve this issue. This workaround consist of change e-link hidraw permission and to add **"Enable SDL"=dword:00000000** **"DisableInput"=dword:00000001** keys in the wine system register (.wine/system.reg file).
+> 
+>Rules:<br>
+>KERNEL=="hidraw*", MODE="666", TAG+="uaccess"<br>KERNEL=="hiddev*", MODE="666", TAG+="uaccess"<br>
+>
+>**.wine/system.reg** patch file in **System\\CurrentControlSet\\Services\\winebus** block:<br>
+>"DisableInput"=dword:00000001<br>"Enable SDL"=dword:00000000
+
 ## 3.2.1. Open Project
 
 ## 3.2.2. flags configuration
