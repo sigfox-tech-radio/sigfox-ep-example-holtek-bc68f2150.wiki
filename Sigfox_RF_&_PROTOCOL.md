@@ -2,6 +2,8 @@ All the documents available here are used to help the designer to develop on thi
 
 Please note as the compliance with Sigfox specification is "implementation dependent" (Hardware design, layout, BOM, firmware) you will have to pass Sigfox certification process to ensure the compatibility of your design and match Sigfox requirements.
 
+you will found all necessary elements here: [Sigfox Certification](https://build.sigfox.com/sigfox_certification)
+
 RF & Protocol test reports are given as examples to help the designer.
 
 Examples: 
