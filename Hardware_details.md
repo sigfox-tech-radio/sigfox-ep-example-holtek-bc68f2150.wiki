@@ -12,6 +12,9 @@
 | Digital Input Level High (Vdd 3V) | VIH  | 2.1  | 3  | Vcc  |
 | Digital Input Level Low (Vdd 3V) | VIL | 0.0  | 0.9 | Vcc  |
 
+Please be aware that Power supply impedance have to be as low as possible in order to ensure reliable transmission & modulation.
+if the battery used to power you device is not < few Ohms of internal resistor, please consider voltage regulators to stabilize power supply during the radio burst.
+ 
 # 4.2. Schematic explanation
 
 ## 4.2.1 Schematic
