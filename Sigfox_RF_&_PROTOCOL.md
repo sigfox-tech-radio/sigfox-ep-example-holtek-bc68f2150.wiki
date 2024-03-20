@@ -3,6 +3,8 @@ All the documents available here are used to help the designer to develop on thi
 Please note as the compliance with Sigfox specification is "implementation dependent" (Hardware design, layout, BOM, firmware) you will have to pass Sigfox certification process to ensure the compatibility of your design and match Sigfox requirements.
 
 RF & Protocol test reports are given as examples to help the designer.
+
 Examples: 
-[RC1 100bps Low Power](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/rc1_100bps_lp)
-[RC1 100bps High Power] (https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/rc1_100bps_hp)
+* [RC1 100bps Low Power](https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/rc1_100bps_lp)
+
+* [RC1 100bps High Power] (https://github.com/sigfox-tech-radio/sigfox-ep-example-holtek-bc68f2150/wiki/rc1_100bps_hp)
