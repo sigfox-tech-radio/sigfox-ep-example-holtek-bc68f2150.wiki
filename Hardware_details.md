@@ -66,7 +66,7 @@ Crystal selection is a critical part of the design for any Radio system. here is
 | Frequency temperature tolerance  | Ftemp   | -   | +/-10   | ppm   |
 | ESR  | ESR   | -   | 40   | Ω   |
 
-The reference that was used in the ref design is : ECS-160-16-33B-CKM-TR
+The reference that was used in the ref design is :  ECS-160-16-33B-CKM-TR but we have also validated ref. : ECS-160-CDX-2469 and FTR5244-A0/16.000MHz Rakon
 
 ## 4.2.4. Connectors
 
